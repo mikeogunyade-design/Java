@@ -1,0 +1,76 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$SelectAll">
+      <i c="1" l="1757313265177" />
+    </e>
+    <e n="$Undo">
+      <i c="32" l="1757322303104" />
+    </e>
+    <e n="Debug">
+      <i c="2" l="1757316038647" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="912" l="1757322880140" />
+    </e>
+    <e n="EditorChooseLookupItem">
+      <i c="96" l="1757321655754" />
+    </e>
+    <e n="EditorCopy">
+      <i c="24" l="1757320897676" />
+    </e>
+    <e n="EditorDown">
+      <i c="81" l="1757322266372" />
+    </e>
+    <e n="EditorEnter">
+      <i c="87" l="1757321694422" />
+    </e>
+    <e n="EditorLeft">
+      <i c="184" l="1757321649620" />
+    </e>
+    <e n="EditorLineEnd">
+      <i c="1" l="1757310973472" />
+    </e>
+    <e n="EditorLineStart">
+      <i c="1" l="1757317637042" />
+    </e>
+    <e n="EditorPaste">
+      <i c="25" l="1757320819988" />
+    </e>
+    <e n="EditorRight">
+      <i c="114" l="1757321613172" />
+    </e>
+    <e n="EditorUp">
+      <i c="32" l="1757322267523" />
+    </e>
+    <e n="OpenFile">
+      <i c="1" l="1727356888429" />
+    </e>
+    <e n="Run">
+      <i c="18" l="1757321681324" />
+    </e>
+    <e n="SaveAll">
+      <i c="4" l="1757319907081" />
+    </e>
+    <e n="Stop">
+      <i c="1" l="1727356932455" />
+    </e>
+    <e n="WelcomeScreen.OpenProject">
+      <i c="1" l="1723576228176" />
+    </e>
+    <e n="com.intellij.codeInsight.documentation.DocumentationLinkHandler$ActivateLinkAction">
+      <i c="1" l="1757311909752" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.impl.MoreActionGroup">
+      <i c="1" l="1757313209081" />
+    </e>
+    <e n="com.intellij.openapi.editor.impl.EditorMarkupModelImpl$TrafficLightAction">
+      <i c="13" l="1757319524031" />
+    </e>
+    <e n="com.intellij.openapi.editor.impl.TrafficLightPopup$MenuAction">
+      <i c="1" l="1757313392768" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="7" l="1757316074769" />
+    </e>
+  </component>
+</application>

@@ -1,0 +1,17 @@
+<application>
+  <component name="DimensionService">
+    <size key="GridCell.Tab.0.left.0.0.1300.942" width="1258" height="215" />
+    <size key="GridCell.Tab.0.center.0.0.1300.942" width="1258" height="215" />
+    <size key="GridCell.Tab.0.right.0.0.1300.942" width="1258" height="215" />
+    <size key="GridCell.Tab.0.bottom.0.0.1300.942" width="1258" height="215" />
+  </component>
+  <component name="WindowManager">
+    <frame x="140" y="51" width="1400" height="771" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="440" y="103" width="800" height="612" key="new project wizard" timestamp="1722450242868">
+      <screen x="0" y="31" width="1681" height="811" />
+    </state>
+    <state x="440" y="103" width="800" height="612" key="new project wizard/0.31.1681.811" timestamp="1722450242868" />
+  </component>
+</application>

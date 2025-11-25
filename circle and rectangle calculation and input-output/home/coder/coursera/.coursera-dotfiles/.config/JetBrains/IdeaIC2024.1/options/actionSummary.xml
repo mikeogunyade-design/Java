@@ -1,0 +1,82 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$Copy">
+      <i c="2" l="1726777458387" />
+    </e>
+    <e n="$Paste">
+      <i c="2" l="1726777462789" />
+    </e>
+    <e n="$SelectAll">
+      <i c="4" l="1757989014985" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="224" l="1757989319930" />
+    </e>
+    <e n="EditorChooseLookupItem">
+      <i c="69" l="1757989322644" />
+    </e>
+    <e n="EditorChooseLookupItemReplace">
+      <i c="2" l="1726777451892" />
+    </e>
+    <e n="EditorCopy">
+      <i c="6" l="1757989165856" />
+    </e>
+    <e n="EditorDown">
+      <i c="12" l="1757988334515" />
+    </e>
+    <e n="EditorEnter">
+      <i c="74" l="1757989143861" />
+    </e>
+    <e n="EditorLeft">
+      <i c="125" l="1757989310990" />
+    </e>
+    <e n="EditorLineEnd">
+      <i c="1" l="1757987634804" />
+    </e>
+    <e n="EditorPaste">
+      <i c="7" l="1757988703604" />
+    </e>
+    <e n="EditorRight">
+      <i c="49" l="1757989073592" />
+    </e>
+    <e n="EditorSplitLine">
+      <i c="1" l="1757987852475" />
+    </e>
+    <e n="EditorUp">
+      <i c="3" l="1757987606278" />
+    </e>
+    <e n="Generate">
+      <i c="1" l="1757986521457" />
+    </e>
+    <e n="GenerateConstructor">
+      <i c="1" l="1757986523864" />
+    </e>
+    <e n="NewClass">
+      <i c="4" l="1757987484959" />
+    </e>
+    <e n="OpenFile">
+      <i c="2" l="1726777472505" />
+    </e>
+    <e n="Run">
+      <i c="7" l="1757989335885" />
+    </e>
+    <e n="SaveAll">
+      <i c="2" l="1758010033808" />
+    </e>
+    <e n="SearchEverywhere">
+      <i c="1" l="1757987642706" />
+    </e>
+    <e n="Stop">
+      <i c="1" l="1757989084373" />
+    </e>
+    <e n="WelcomeScreen.CreateNewProject">
+      <i c="1" l="1726777254913" />
+    </e>
+    <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
+      <i c="1" l="1757986307844" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="2" l="1757989102312" />
+    </e>
+  </component>
+</application>

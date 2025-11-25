@@ -1,0 +1,73 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$SelectAll">
+      <i c="9" l="1758212638745" />
+    </e>
+    <e n="$Undo">
+      <i c="10" l="1758211824033" />
+    </e>
+    <e n="Debug">
+      <i c="1" l="1758212307927" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="869" l="1758212640245" />
+    </e>
+    <e n="EditorChooseLookupItem">
+      <i c="59" l="1758212147339" />
+    </e>
+    <e n="EditorCopy">
+      <i c="15" l="1758212583581" />
+    </e>
+    <e n="EditorDelete">
+      <i c="1" l="1724688915426" />
+    </e>
+    <e n="EditorDown">
+      <i c="46" l="1758212380704" />
+    </e>
+    <e n="EditorEnter">
+      <i c="53" l="1758212201709" />
+    </e>
+    <e n="EditorLeft">
+      <i c="144" l="1758212714764" />
+    </e>
+    <e n="EditorLineEnd">
+      <i c="1" l="1758209502944" />
+    </e>
+    <e n="EditorLineStart">
+      <i c="1" l="1758202739463" />
+    </e>
+    <e n="EditorPaste">
+      <i c="17" l="1758212655985" />
+    </e>
+    <e n="EditorRight">
+      <i c="203" l="1758212523558" />
+    </e>
+    <e n="EditorTab">
+      <i c="1" l="1758208809258" />
+    </e>
+    <e n="EditorUp">
+      <i c="7" l="1758212381394" />
+    </e>
+    <e n="Generate">
+      <i c="2" l="1758204202485" />
+    </e>
+    <e n="GenerateGetterAndSetter">
+      <i c="2" l="1758204205048" />
+    </e>
+    <e n="NewClass">
+      <i c="5" l="1758203445942" />
+    </e>
+    <e n="Run">
+      <i c="4" l="1758212725733" />
+    </e>
+    <e n="SaveAll">
+      <i c="2" l="1758212757253" />
+    </e>
+    <e n="Tree-selectNext">
+      <i c="2" l="1758204207332" />
+    </e>
+    <e n="WelcomeScreen.CreateNewProject">
+      <i c="1" l="1724688221783" />
+    </e>
+  </component>
+</application>

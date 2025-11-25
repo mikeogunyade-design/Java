@@ -1,0 +1,193 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="AJSD_C2M2L3_Item_07_Protecting_your_code_GL" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf ideFingerprint="a6h67yzvlq7a" SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file>
+        <entry file="file://$PROJECT_DIR$/src/CoffeeMachine.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="593">
+              <caret line="105" column="24" lean-forward="true" selection-start-line="105" selection-start-column="24" selection-end-line="105" selection-end-column="24" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/Coffee.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="550">
+              <caret line="25" column="33" selection-start-line="25" selection-start-column="33" selection-end-line="25" selection-end-column="33" />
+              <folding>
+                <element signature="e#1865#1866#0" expanded="true" />
+                <element signature="e#1939#1940#0" expanded="true" />
+                <element signature="e#1971#1972#0" expanded="true" />
+                <element signature="e#2048#2049#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/Espresso.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="154">
+              <caret line="7" column="106" selection-start-line="7" selection-start-column="106" selection-end-line="7" selection-end-column="106" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/Latte.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="110">
+              <caret line="5" column="127" selection-start-line="5" selection-start-column="127" selection-end-line="5" selection-end-column="127" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "JAVA": {
+      "usageCount": 11,
+      "lastUsed": 1758655702763
+    }
+  }
+}]]></component>
+  <component name="IdeDocumentHistory">
+    <changedPaths>
+      <option value="$PROJECT_DIR$/src/Coffee.java" />
+      <option value="$PROJECT_DIR$/src/Espresso.java" />
+      <option value="$PROJECT_DIR$/src/Latte.java" />
+      <option value="$PROJECT_DIR$/src/CoffeeMachine.java" />
+    </changedPaths>
+  </component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="JAVA">
+      <summary usageCount="11" lastUsage="1758655702763" />
+    </language>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="PackagesPane" />
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="AJSD_C2M2L3_Item_07_Protecting_your_code_GL" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///home/coder/coursera/AJSD_C2M2L3_Item_07_Protecting_your_code_GL}" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="AJSD_C2M2L3_Item_07_Protecting_your_code_GL" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///home/coder/coursera/AJSD_C2M2L3_Item_07_Protecting_your_code_GL}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file:///home/coder/coursera/AJSD_C2M2L3_Item_07_Protecting_your_code_GL/src}" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="RunConfigurationStartHistory">
+    <history>
+      <element setting="Application.CoffeeMachine" />
+    </history>
+  </component>
+  <component name="ToolWindowManager">
+    <layout>
+      <window_info id="Bookmarks" order="0" side_tool="true" />
+      <window_info active="true" content_ui="combo" id="Project" order="1" visible="true" weight="0.25038463" />
+      <window_info id="Learn" order="2" />
+      <window_info id="Structure" order="3" side_tool="true" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Find" order="1" />
+      <window_info anchor="bottom" id="Run" order="2" visible="true" weight="0.33017677" />
+      <window_info anchor="bottom" id="Debug" order="3" weight="0.4" />
+      <window_info anchor="bottom" id="TODO" order="4" />
+      <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
+      <window_info anchor="bottom" id="Problems View" order="6" />
+      <window_info anchor="bottom" id="Terminal" order="7" />
+      <window_info anchor="bottom" id="Services" order="8" />
+      <window_info anchor="bottom" id="Build" order="9" />
+      <window_info anchor="right" id="Coverage" order="0" side_tool="true" />
+      <window_info anchor="right" id="AIAssistant" order="1" />
+      <window_info anchor="right" id="Notifications" order="2" weight="0.25" />
+      <unified_weights bottom="0.33017677" left="0.25038463" />
+    </layout>
+    <recentWindows>
+      <value>Project</value>
+      <value>Run</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="169" y="48" width="1034" height="849" key="#Project_Structure" timestamp="1758654747991">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state x="169" y="48" width="1034" height="849" key="#Project_Structure/0.31.1300.911@0.31.1300.911" timestamp="1758654747991" />
+    <state width="1258" height="233" key="GridCell.Tab.0.bottom" timestamp="1758654271488">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state width="1258" height="233" key="GridCell.Tab.0.bottom/0.31.1300.911@0.31.1300.911" timestamp="1758654271488" />
+    <state width="1258" height="233" key="GridCell.Tab.0.center" timestamp="1758654271488">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state width="1258" height="233" key="GridCell.Tab.0.center/0.31.1300.911@0.31.1300.911" timestamp="1758654271488" />
+    <state width="1258" height="233" key="GridCell.Tab.0.left" timestamp="1758654271488">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state width="1258" height="233" key="GridCell.Tab.0.left/0.31.1300.911@0.31.1300.911" timestamp="1758654271488" />
+    <state width="1258" height="233" key="GridCell.Tab.0.right" timestamp="1758654271488">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state width="1258" height="233" key="GridCell.Tab.0.right/0.31.1300.911@0.31.1300.911" timestamp="1758654271488" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/src/Coffee.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="550">
+          <caret line="25" column="33" selection-start-line="25" selection-start-column="33" selection-end-line="25" selection-end-column="33" />
+          <folding>
+            <element signature="e#1939#1940#0" expanded="true" />
+            <element signature="e#2048#2049#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Espresso.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="154">
+          <caret line="7" column="106" selection-start-line="7" selection-start-column="106" selection-end-line="7" selection-end-column="106" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Latte.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="110">
+          <caret line="5" column="127" selection-start-line="5" selection-start-column="127" selection-end-line="5" selection-end-column="127" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/CoffeeMachine.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="593">
+          <caret line="105" column="24" lean-forward="true" selection-start-line="105" selection-start-column="24" selection-end-line="105" selection-end-column="24" />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

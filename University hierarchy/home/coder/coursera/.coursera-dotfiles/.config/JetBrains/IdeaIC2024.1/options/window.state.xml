@@ -1,0 +1,21 @@
+<application>
+  <component name="DimensionService">
+    <size key="GridCell.Tab.0.left.0.0.1300.942" width="1258" height="248" />
+    <size key="GridCell.Tab.0.center.0.0.1300.942" width="1258" height="248" />
+    <size key="GridCell.Tab.0.right.0.0.1300.942" width="1258" height="248" />
+    <size key="GridCell.Tab.0.bottom.0.0.1300.942" width="1258" height="248" />
+  </component>
+  <component name="WindowManager">
+    <frame x="10" y="51" width="1367" height="873" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="540" y="203" width="434" height="488" key="FileChooserDialogImpl" timestamp="1724688237084">
+      <screen x="0" y="31" width="1387" height="913" />
+    </state>
+    <state x="540" y="203" width="434" height="488" key="FileChooserDialogImpl/0.31.1387.913" timestamp="1724688237084" />
+    <state x="293" y="137" width="929" height="616" key="new project wizard" timestamp="1724688271293">
+      <screen x="0" y="31" width="1387" height="913" />
+    </state>
+    <state x="293" y="137" width="929" height="616" key="new project wizard/0.31.1387.913" timestamp="1724688271293" />
+  </component>
+</application>

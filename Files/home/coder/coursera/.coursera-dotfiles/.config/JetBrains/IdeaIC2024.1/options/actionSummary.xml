@@ -1,0 +1,46 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$Undo">
+      <i c="3" l="1757428444931" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="50" l="1757428690616" />
+    </e>
+    <e n="EditorChooseLookupItem">
+      <i c="60" l="1757428866731" />
+    </e>
+    <e n="EditorCopy">
+      <i c="1" l="1757426218693" />
+    </e>
+    <e n="EditorDown">
+      <i c="11" l="1757428844400" />
+    </e>
+    <e n="EditorEnter">
+      <i c="38" l="1757428852936" />
+    </e>
+    <e n="EditorLeft">
+      <i c="4" l="1757428060479" />
+    </e>
+    <e n="EditorPaste">
+      <i c="3" l="1757428586724" />
+    </e>
+    <e n="EditorRight">
+      <i c="46" l="1757428748300" />
+    </e>
+    <e n="EditorUp">
+      <i c="6" l="1757428865473" />
+    </e>
+    <e n="NewClass">
+      <i c="2" l="1757428021206" />
+    </e>
+    <e n="Run">
+      <i c="2" l="1757428883287" />
+    </e>
+    <e n="Stop">
+      <i c="1" l="1723640656357" />
+    </e>
+    <e n="WelcomeScreen.OpenProject">
+      <i c="1" l="1723640544783" />
+    </e>
+  </component>
+</application>

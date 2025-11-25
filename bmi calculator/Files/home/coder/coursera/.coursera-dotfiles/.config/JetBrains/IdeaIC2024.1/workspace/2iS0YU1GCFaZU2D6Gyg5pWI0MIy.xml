@@ -1,0 +1,164 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="bmi-calculator-app-lab" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf ideFingerprint="a6h67yzvlq7a" SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/BMICalculator.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="286">
+              <caret line="46" column="9" selection-start-line="46" selection-start-column="9" selection-end-line="46" selection-end-column="9" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/Main.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="208">
+              <caret line="56" column="60" selection-start-line="56" selection-start-column="60" selection-end-line="56" selection-end-column="60" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/src/UserInput.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="295">
+              <caret line="89" selection-start-line="89" selection-end-line="89" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "JAVA": {
+      "usageCount": 5,
+      "lastUsed": 1757308046759
+    }
+  }
+}]]></component>
+  <component name="IdeDocumentHistory">
+    <changedPaths>
+      <option value="$PROJECT_DIR$/src/BMICalculator.java" />
+      <option value="$PROJECT_DIR$/src/Main.java" />
+      <option value="$PROJECT_DIR$/src/UserInput.java" />
+    </changedPaths>
+  </component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="JAVA">
+      <summary usageCount="5" lastUsage="1757308046759" />
+    </language>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="PackagesPane" />
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="bmi-calculator-app-lab" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///home/coder/coursera/bmi-calculator-app-lab}" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="bmi-calculator-app-lab" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///home/coder/coursera/bmi-calculator-app-lab}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file:///home/coder/coursera/bmi-calculator-app-lab/src}" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="RunConfigurationStartHistory">
+    <history>
+      <element setting="Application.Main" />
+    </history>
+  </component>
+  <component name="ToolWindowManager">
+    <layout>
+      <window_info id="Bookmarks" order="0" side_tool="true" />
+      <window_info active="true" content_ui="combo" id="Project" order="1" visible="true" weight="0.25020343" />
+      <window_info id="Learn" order="2" />
+      <window_info id="Structure" order="3" side_tool="true" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Find" order="1" />
+      <window_info anchor="bottom" id="Run" order="2" show_stripe_button="false" weight="0.33045214" />
+      <window_info anchor="bottom" id="Debug" order="3" weight="0.4" />
+      <window_info anchor="bottom" id="TODO" order="4" />
+      <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
+      <window_info anchor="bottom" id="Problems View" order="6" weight="0.33045214" />
+      <window_info anchor="bottom" id="Terminal" order="7" />
+      <window_info anchor="bottom" id="Services" order="8" />
+      <window_info anchor="bottom" id="Build" order="8" weight="0.33045214" />
+      <window_info anchor="right" id="Coverage" order="0" side_tool="true" />
+      <window_info anchor="right" id="AIAssistant" order="1" />
+      <window_info anchor="right" id="Notifications" order="5" weight="0.25020343" />
+      <unified_weights bottom="0.33045214" left="0.25020343" right="0.25020343" />
+    </layout>
+    <recentWindows>
+      <value>Run</value>
+      <value>Problems View</value>
+      <value>Project</value>
+      <value>Notifications</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state width="1187" height="220" key="GridCell.Tab.0.bottom" timestamp="1757322884184">
+      <screen x="0" y="31" width="1220" height="911" />
+    </state>
+    <state width="1187" height="220" key="GridCell.Tab.0.bottom/0.31.1220.911@0.31.1220.911" timestamp="1757322884184" />
+    <state width="1187" height="220" key="GridCell.Tab.0.center" timestamp="1757322884183">
+      <screen x="0" y="31" width="1220" height="911" />
+    </state>
+    <state width="1187" height="220" key="GridCell.Tab.0.center/0.31.1220.911@0.31.1220.911" timestamp="1757322884183" />
+    <state width="1187" height="220" key="GridCell.Tab.0.left" timestamp="1757322884183">
+      <screen x="0" y="31" width="1220" height="911" />
+    </state>
+    <state width="1187" height="220" key="GridCell.Tab.0.left/0.31.1220.911@0.31.1220.911" timestamp="1757322884183" />
+    <state width="1187" height="220" key="GridCell.Tab.0.right" timestamp="1757322884183">
+      <screen x="0" y="31" width="1220" height="911" />
+    </state>
+    <state width="1187" height="220" key="GridCell.Tab.0.right/0.31.1220.911@0.31.1220.911" timestamp="1757322884183" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/src/BMICalculator.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="286">
+          <caret line="46" column="9" selection-start-line="46" selection-start-column="9" selection-end-line="46" selection-end-column="9" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Main.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="208">
+          <caret line="56" column="60" lean-forward="true" selection-start-line="56" selection-start-column="60" selection-end-line="56" selection-end-column="60" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/UserInput.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="295">
+          <caret line="89" selection-start-line="89" selection-end-line="89" />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

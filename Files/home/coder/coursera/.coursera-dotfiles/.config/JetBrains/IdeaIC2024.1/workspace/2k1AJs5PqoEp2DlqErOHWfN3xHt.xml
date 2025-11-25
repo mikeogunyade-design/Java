@@ -1,0 +1,133 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="getting-started-lab" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf ideFingerprint="a6h67yzvlq7a" SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file>
+        <entry file="file://$PROJECT_DIR$/src/Main.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="66">
+              <caret line="3" column="35" selection-start-line="3" selection-start-column="35" selection-end-line="3" selection-end-column="35" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "JAVA": {
+      "usageCount": 4,
+      "lastUsed": 1756615724740
+    }
+  }
+}]]></component>
+  <component name="IdeDocumentHistory">
+    <changedPaths>
+      <option value="$PROJECT_DIR$/src/Main.java" />
+    </changedPaths>
+  </component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="JAVA">
+      <summary usageCount="4" lastUsage="1756615724743" />
+    </language>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="PackagesPane" />
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="getting-started-lab" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///home/coder/coursera/getting-started-lab}" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="getting-started-lab" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///home/coder/coursera/getting-started-lab}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file:///home/coder/coursera/getting-started-lab/src}" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="ToolWindowManager">
+    <layout>
+      <window_info id="Bookmarks" order="0" side_tool="true" />
+      <window_info active="true" content_ui="combo" id="Project" order="1" visible="true" weight="0.2505365" />
+      <window_info id="Learn" order="2" />
+      <window_info id="Structure" order="3" side_tool="true" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Find" order="1" />
+      <window_info anchor="bottom" id="Run" order="2" visible="true" weight="0.32991555" />
+      <window_info anchor="bottom" id="Debug" order="3" weight="0.4" />
+      <window_info anchor="bottom" id="TODO" order="4" />
+      <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
+      <window_info anchor="bottom" id="Problems View" order="6" />
+      <window_info anchor="bottom" id="Terminal" order="7" />
+      <window_info anchor="bottom" id="Services" order="8" />
+      <window_info anchor="bottom" id="Build" order="9" />
+      <window_info anchor="right" id="Coverage" order="0" side_tool="true" />
+      <window_info anchor="right" id="AIAssistant" order="1" weight="0.3299356" />
+      <window_info anchor="right" id="Notifications" order="2" weight="0.2505365" />
+      <unified_weights bottom="0.32991555" left="0.2505365" right="0.3299356" />
+    </layout>
+    <recentWindows>
+      <value>Run</value>
+      <value>Project</value>
+      <value>AIAssistant</value>
+      <value>Notifications</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state width="890" height="245" key="GridCell.Tab.0.bottom" timestamp="1756617839247">
+      <screen x="0" y="31" width="1220" height="911" />
+    </state>
+    <state width="900" height="248" key="GridCell.Tab.0.bottom/0.31.1144.911@0.31.1144.911" timestamp="1756614787764" />
+    <state width="890" height="245" key="GridCell.Tab.0.bottom/0.31.1220.911@0.31.1220.911" timestamp="1756617839247" />
+    <state width="900" height="248" key="GridCell.Tab.0.bottom/0.31.1229.911@0.31.1229.911" timestamp="1756615526605" />
+    <state width="890" height="245" key="GridCell.Tab.0.center" timestamp="1756617839247">
+      <screen x="0" y="31" width="1220" height="911" />
+    </state>
+    <state width="900" height="248" key="GridCell.Tab.0.center/0.31.1144.911@0.31.1144.911" timestamp="1756614787764" />
+    <state width="890" height="245" key="GridCell.Tab.0.center/0.31.1220.911@0.31.1220.911" timestamp="1756617839247" />
+    <state width="900" height="248" key="GridCell.Tab.0.center/0.31.1229.911@0.31.1229.911" timestamp="1756615526605" />
+    <state width="890" height="245" key="GridCell.Tab.0.left" timestamp="1756617839247">
+      <screen x="0" y="31" width="1220" height="911" />
+    </state>
+    <state width="900" height="248" key="GridCell.Tab.0.left/0.31.1144.911@0.31.1144.911" timestamp="1756614787764" />
+    <state width="890" height="245" key="GridCell.Tab.0.left/0.31.1220.911@0.31.1220.911" timestamp="1756617839247" />
+    <state width="900" height="248" key="GridCell.Tab.0.left/0.31.1229.911@0.31.1229.911" timestamp="1756615526605" />
+    <state width="890" height="245" key="GridCell.Tab.0.right" timestamp="1756617839247">
+      <screen x="0" y="31" width="1220" height="911" />
+    </state>
+    <state width="900" height="248" key="GridCell.Tab.0.right/0.31.1144.911@0.31.1144.911" timestamp="1756614787764" />
+    <state width="890" height="245" key="GridCell.Tab.0.right/0.31.1220.911@0.31.1220.911" timestamp="1756617839247" />
+    <state width="900" height="248" key="GridCell.Tab.0.right/0.31.1229.911@0.31.1229.911" timestamp="1756615526605" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/src/Main.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="66">
+          <caret line="3" column="35" selection-start-line="3" selection-start-column="35" selection-end-line="3" selection-end-column="35" />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

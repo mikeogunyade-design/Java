@@ -1,0 +1,203 @@
+<project version="4">
+  <component name="BookmarksManager">
+    <option name="groups">
+      <GroupState>
+        <option name="name" value="programming-with-abstraction" />
+      </GroupState>
+    </option>
+  </component>
+  <component name="FileEditorManager">
+    <leaf ideFingerprint="a6h67yzvlq7a" SIDE_TABS_SIZE_LIMIT_KEY="-1">
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/Main.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="217">
+              <caret line="32" column="47" selection-start-line="32" selection-start-column="47" selection-end-line="32" selection-end-column="47" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/Circle.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="414">
+              <caret line="19" column="56" selection-start-line="19" selection-start-column="56" selection-end-line="19" selection-end-column="56" />
+              <folding>
+                <element signature="e#87#88#0" expanded="true" />
+                <element signature="e#118#119#0" expanded="true" />
+                <element signature="e#300#301#0" expanded="true" />
+                <element signature="e#379#380#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file>
+        <entry file="file://$PROJECT_DIR$/src/Rectangle.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="260">
+              <caret line="16" column="24" selection-start-line="16" selection-start-column="24" selection-end-line="16" selection-end-column="24" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/Shape.java">
+          <provider editor-type-id="text-editor" selected="true">
+            <state relative-caret-position="66">
+              <caret line="3" column="26" selection-start-line="3" selection-start-column="26" selection-end-line="3" selection-end-column="26" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+    </leaf>
+  </component>
+  <component name="FileTypeUsageLocalSummary"><![CDATA[{
+  "data": {
+    "JAVA": {
+      "usageCount": 10,
+      "lastUsed": 1758009770022
+    },
+    "IDEA_MODULE": {
+      "usageCount": 1,
+      "lastUsed": 1757986279070
+    }
+  }
+}]]></component>
+  <component name="GitSEFilterConfiguration">{}</component>
+  <component name="IdeDocumentHistory">
+    <changedPaths>
+      <option value="$PROJECT_DIR$/src/Shape.java" />
+      <option value="$PROJECT_DIR$/src/Circle.java" />
+      <option value="$PROJECT_DIR$/src/Rectangle.java" />
+      <option value="$PROJECT_DIR$/src/Main.java" />
+    </changedPaths>
+  </component>
+  <component name="IgnoredFileRootStore">
+    <option name="generatedRoots">
+      <set>
+        <option value="$PROJECT_DIR$/.idea" />
+      </set>
+    </option>
+  </component>
+  <component name="LanguageUsageStatistics">
+    <language id="JAVA">
+      <summary usageCount="10" lastUsage="1758009770022" />
+    </language>
+  </component>
+  <component name="ProjectView">
+    <navigator currentView="ProjectPane" proportions="" version="1" />
+    <panes>
+      <pane id="PackagesPane" />
+      <pane id="ProjectPane">
+        <subPane>
+          <expand>
+            <path>
+              <item name="programming-with-abstraction" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///home/coder/coursera/IdeaProjects/programming-with-abstraction}" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="programming-with-abstraction" type="b2602c69:ProjectViewProjectNode" />
+              <item name="dir{file:///home/coder/coursera/IdeaProjects/programming-with-abstraction}" type="462c0819:PsiDirectoryNode" />
+              <item name="dir{file:///home/coder/coursera/IdeaProjects/programming-with-abstraction/src}" type="462c0819:PsiDirectoryNode" />
+            </path>
+          </expand>
+          <select />
+        </subPane>
+      </pane>
+      <pane id="Scope" />
+    </panes>
+  </component>
+  <component name="ToolWindowManager">
+    <layout>
+      <window_info id="Bookmarks" order="0" side_tool="true" />
+      <window_info active="true" content_ui="combo" id="Project" order="1" visible="true" weight="0.25038463" />
+      <window_info id="Learn" order="2" />
+      <window_info id="Structure" order="3" side_tool="true" />
+      <window_info anchor="bottom" id="Version Control" order="0" />
+      <window_info anchor="bottom" id="Find" order="1" weight="0.32991803" />
+      <window_info anchor="bottom" id="Run" order="2" visible="true" weight="0.32991803" />
+      <window_info anchor="bottom" id="Debug" order="3" weight="0.4" />
+      <window_info anchor="bottom" id="TODO" order="4" />
+      <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
+      <window_info anchor="bottom" id="Problems View" order="6" />
+      <window_info anchor="bottom" id="Terminal" order="7" />
+      <window_info anchor="bottom" id="Services" order="8" />
+      <window_info anchor="bottom" id="Build" order="9" />
+      <window_info anchor="right" id="Coverage" order="0" side_tool="true" />
+      <window_info anchor="right" id="AIAssistant" order="1" />
+      <window_info anchor="right" id="Notifications" order="2" weight="0.25" />
+      <unified_weights bottom="0.32991803" left="0.25038463" />
+    </layout>
+    <recentWindows>
+      <value>Run</value>
+      <value>Find</value>
+      <value>Project</value>
+    </recentWindows>
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="463" y="179" width="402" height="566" key="#com.intellij.ide.util.MemberChooser" timestamp="1757987989544">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state x="463" y="179" width="402" height="566" key="#com.intellij.ide.util.MemberChooser/0.31.1300.911@0.31.1300.911" timestamp="1757987989544" />
+    <state width="1258" height="213" key="GridCell.Tab.0.bottom" timestamp="1757989107240">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state width="1258" height="213" key="GridCell.Tab.0.bottom/0.31.1300.911@0.31.1300.911" timestamp="1757989107240" />
+    <state width="1258" height="213" key="GridCell.Tab.0.center" timestamp="1757989107240">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state width="1258" height="213" key="GridCell.Tab.0.center/0.31.1300.911@0.31.1300.911" timestamp="1757989107240" />
+    <state width="1258" height="213" key="GridCell.Tab.0.left" timestamp="1757989107240">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state width="1258" height="213" key="GridCell.Tab.0.left/0.31.1300.911@0.31.1300.911" timestamp="1757989107240" />
+    <state width="1258" height="213" key="GridCell.Tab.0.right" timestamp="1757989107240">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state width="1258" height="213" key="GridCell.Tab.0.right/0.31.1300.911@0.31.1300.911" timestamp="1757989107240" />
+    <state x="318" y="237" width="672" height="688" key="search.everywhere.popup" timestamp="1757987647822">
+      <screen x="0" y="31" width="1300" height="911" />
+    </state>
+    <state x="318" y="237" width="672" height="688" key="search.everywhere.popup/0.31.1300.911@0.31.1300.911" timestamp="1757987647822" />
+  </component>
+  <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/programming-with-abstraction.iml">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Shape.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="66">
+          <caret line="3" column="26" selection-start-line="3" selection-start-column="26" selection-end-line="3" selection-end-column="26" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Main.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="217">
+          <caret line="32" column="47" selection-start-line="32" selection-start-column="47" selection-end-line="32" selection-end-column="47" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Circle.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="414">
+          <caret line="19" column="56" selection-start-line="19" selection-start-column="56" selection-end-line="19" selection-end-column="56" />
+          <folding>
+            <element signature="e#87#88#0" expanded="true" />
+            <element signature="e#118#119#0" expanded="true" />
+            <element signature="e#300#301#0" expanded="true" />
+            <element signature="e#379#380#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/Rectangle.java">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="260">
+          <caret line="16" column="24" selection-start-line="16" selection-start-column="24" selection-end-line="16" selection-end-column="24" />
+        </state>
+      </provider>
+    </entry>
+  </component>
+</project>

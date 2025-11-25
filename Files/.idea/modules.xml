@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/Files.iml" filepath="$PROJECT_DIR$/.idea/Files.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Solution/Solution.iml" filepath="$PROJECT_DIR$/Solution/Solution.iml" />
+      <module fileurl="file://$PROJECT_DIR$/home/coder/coursera/IdeaProjects/Solution/Solution2.iml" filepath="$PROJECT_DIR$/home/coder/coursera/IdeaProjects/Solution/Solution2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/home/coder/coursera/Solution/Solution3.iml" filepath="$PROJECT_DIR$/home/coder/coursera/Solution/Solution3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/home/coder/coursera/IdeaProjects/creating-multiple-classes/creating-multiple-classes.iml" filepath="$PROJECT_DIR$/home/coder/coursera/IdeaProjects/creating-multiple-classes/creating-multiple-classes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/home/coder/coursera/getting-started-lab/getting-started-lab.iml" filepath="$PROJECT_DIR$/home/coder/coursera/getting-started-lab/getting-started-lab.iml" />
+    </modules>
+  </component>
+</project>
